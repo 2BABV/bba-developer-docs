@@ -253,6 +253,11 @@ body {
   background-color: var(--color-2ba-ivoor-licht);
 }
 
+/* Keep header, field, and parameter names on one line in reference tables. */
+.md-typeset table:not([class]) td:first-child code {
+  white-space: nowrap;
+}
+
 .md-typeset :is(.admonition, details).note {
   border-color: var(--color-2ba-zacht-lila);
 }

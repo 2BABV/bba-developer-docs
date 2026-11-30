@@ -10,7 +10,7 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   logo: assets/logo.png
-  favicon: assets/logo.png
+  favicon: assets/favicon.png
   palette:
     scheme: default
     primary: custom
@@ -76,6 +76,7 @@ nav:
     - Introduction: api/wcf-introduction.md
     - Error Codes: api/wcf-error-codes.md
     - Example - JSON Service Request: api/wcf-example-json-request.md
+    - DeliveryUpload - UploadFile: api/wcf-deliveryupload-uploadfile.md
 
 extra:
   social:

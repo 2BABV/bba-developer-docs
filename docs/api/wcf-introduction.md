@@ -39,6 +39,7 @@ http(s)://api.2ba.nl/<major versionnumber>/<protocol>/<servicename>
 - [API Version 1 (Swagger)](https://api.2ba.nl/1/docs/index.html?url=/1/docs/swagger.json){ target=_blank }
 - [Error codes](wcf-error-codes.md)
 - [JSON service request example](wcf-example-json-request.md)
+- [DeliveryUpload — UploadFile](wcf-deliveryupload-uploadfile.md)
 - [Information for suppliers](https://www.2ba.nl/documentatie/webservices/information-for-suppliers/){ target=_blank }
 - [Reference architecture](https://www.2ba.nl/documentatie/webservices/reference-architecture/){ target=_blank }
 - [Changelog](https://www.2ba.nl/documentatie/webservices/changelog/){ target=_blank }

@@ -24,6 +24,8 @@ The Aspire Dashboard opens in your browser automatically. From there, click the 
 
 All documentation lives in the `docs/` folder as Markdown files. The site navigation is defined in `mkdocs.yml` under the `nav:` key.
 
+The [2ba.be](https://2ba.be/) styling is adapted in [`docs/stylesheets/extra.css`](docs/stylesheets/extra.css). Headers and panels use ivory (`#ede7d7`); regular text uses Calibri at 17px with default browser settings. For devices without Calibri, the Latin Carlito fonts are bundled from `@fontsource/carlito` 5.3.0 under the [SIL Open Font License](docs/assets/fonts/carlito/LICENSE). No external font service is required. The docs retain their 2BA logo without a tagline and their original heading font stack (AllRoundGothic, Nunito, Trebuchet MS, sans-serif).
+
 To add a new page:
 
 1. Create a `.md` file under `docs/`

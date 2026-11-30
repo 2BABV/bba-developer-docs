@@ -7,6 +7,7 @@
   </PropertyGroup>
   <ItemGroup>
     <None Include="$(MSBuildThisFileDirectory)**\*" />
+    <None Include="$(MSBuildThisFileDirectory)api\wcf-deliveryupload-uploadfile.md" />
     <None Include="$(MSBuildThisFileDirectory)api\wcf-error-codes.md" />
     <None Include="$(MSBuildThisFileDirectory)api\wcf-example-json-request.md" />
     <None Include="$(MSBuildThisFileDirectory)api\wcf-introduction.md" />

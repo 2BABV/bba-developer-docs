@@ -1,6 +1,25 @@
-# Welcome to 2BA Developer Documentation
+---
+title: Developer Documentation
+hide:
+  - navigation
+---
 
-Welcome to the official developer documentation for **2BA**. Here you'll find everything you need to integrate with our APIs and leverage our integration capabilities.
+<section class="docs-intro" aria-labelledby="welcome-to-2ba-developer-documentation" markdown>
+
+<div class="docs-intro__copy" markdown>
+
+# 2BA Developer Documentation { #welcome-to-2ba-developer-documentation }
+
+Connect your software to 2BA.
+{ .docs-intro__lead }
+
+Explore the APIs for product and environmental data, get an access token, or find the integration guide for your platform.
+
+[Browse APIs :octicons-arrow-down-16:](#apis-specifications){ .md-button .docs-intro__action }
+
+</div>
+
+</section>
 
 ## APIs & Specifications
 

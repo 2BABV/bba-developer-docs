@@ -22,6 +22,23 @@
   font-display: swap;
 }
 
+/* All Round Gothic by Dharma Type, self-hosted under 2BA's licence. */
+@font-face {
+  font-family: "All Round Gothic";
+  src: url("../assets/fonts/all-round-gothic/all-round-gothic-medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "All Round Gothic";
+  src: url("../assets/fonts/all-round-gothic/all-round-gothic-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root,
 [data-md-color-scheme="default"] {
   --color-2ba-blauw: #004b73;
@@ -31,7 +48,7 @@
   --color-2ba-ivoor-donker: #dbd7c8;
   --color-2ba-licht-blauw: #b3c3c4;
   --color-2ba-zacht-lila: #b9b3ce;
-  --font-2ba-heading: AllRoundGothic, Nunito, "Trebuchet MS", sans-serif;
+  --font-2ba-heading: "All Round Gothic", Nunito, "Trebuchet MS", sans-serif;
 
   --md-primary-fg-color: var(--color-2ba-blauw);
   --md-primary-bg-color: white;
@@ -64,6 +81,25 @@ body {
 .md-header__button.md-logo img {
   height: 2.2rem;
   width: auto;
+}
+
+/* Where the logo is shown, its bottom edge sits 0.6rem (margin + padding) above the
+   header's bottom. Every header item is seated on that edge. */
+@media screen and (min-width: 76.25em) {
+  .md-header__inner {
+    align-items: flex-end;
+  }
+
+  /* A bottom-aligned 1.8rem line puts the title's baseline on the edge. */
+  .md-header__title {
+    height: 1.8rem;
+    line-height: 1.8rem;
+  }
+
+  /* The search box is inset 0.3rem by its own padding; lift it the remaining 0.3rem. */
+  .md-search {
+    margin-bottom: 0.3rem;
+  }
 }
 
 .md-header__title,
@@ -130,7 +166,7 @@ body {
 
 .md-typeset h2 {
   margin: 1.4em 0 0.5em;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .md-typeset a:not(.headerlink, .md-button, .md-content__button, .tabbed-labels a) {
@@ -185,7 +221,7 @@ body {
   z-index: -1;
   inset: 0 -2% 0 auto;
   width: 43%;
-  background: url("../assets/product-data.svg") center / contain no-repeat;
+  background: url("../assets/upload-monitor.svg") center / contain no-repeat;
   content: "";
   pointer-events: none;
 }

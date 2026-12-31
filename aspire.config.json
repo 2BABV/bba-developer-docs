@@ -1,0 +1,8 @@
+{
+  "appHost": {
+    "path": "2ba-developer-docs.AppHost/2ba-developer-docs.AppHost.csproj"
+  },
+  "sdk": {
+    "version": "17.0.2"
+  }
+}
